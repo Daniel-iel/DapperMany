@@ -25,7 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Dapper" Version="2.1.86" />
+    <PackageReference Include="Dapper" Version="2.1.100" />
   </ItemGroup>
 
   <ItemGroup>
